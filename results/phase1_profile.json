@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "online_retail_II.xlsx",
+    "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "size_bytes": 45622278
+  },
+  "counts": {
+    "input_rows": 1067371,
+    "accepted_rows": 1067371,
+    "rejected_rows": 0,
+    "missing_customer_id": 243007,
+    "missing_country": 0,
+    "missing_description": 4382
+  },
+  "rejected_reasons": {},
+  "source_sheets": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "event_counts": {
+    "sale": 1044415,
+    "return_or_cancellation": 22950,
+    "adjustment": 6
+  },
+  "signed_amounts_gbp": {
+    "sale": "20972594.568",
+    "return_or_cancellation": "-1527041.43",
+    "adjustment": "-158302.57",
+    "sale_plus_returns": "19445553.138"
+  },
+  "date_range": {
+    "first": "2009-12-01 07:45:00",
+    "last": "2011-12-09 12:50:00"
+  },
+  "unique": {
+    "invoices": 53628,
+    "products": 5304,
+    "known_customers": 5942,
+    "countries": 43
+  },
+  "assumptions": [
+    "Amounts are in GBP; no currency conversion.",
+    "Identical-looking source lines are retained; they may be legitimate.",
+    "Negative prices and inconsistent positive-quantity cancellation codes are adjustment rows.",
+    "Missing customer IDs are retained for transaction analysis.",
+    "Money and sales definitions require business validation before warehouse KPI publication."
+  ]
+}

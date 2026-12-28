@@ -1,0 +1,65 @@
+{
+  "data_proxy": "Observed positive paid merchandise sales; not observed unconstrained demand.",
+  "cohort": {
+    "count": 500,
+    "selection": "Top training-period units, with at least 90 active training-period dates."
+  },
+  "splits": {
+    "train": {
+      "first_origin": "2010-03-01",
+      "last_target": "2011-07-31",
+      "rows": 37000,
+      "weeks": 74
+    },
+    "calibration": {
+      "first_origin": "2011-08-01",
+      "last_target": "2011-09-25",
+      "rows": 4000,
+      "weeks": 8
+    },
+    "test": {
+      "first_origin": "2011-10-01",
+      "last_target": "2011-11-25",
+      "rows": 4000,
+      "weeks": 8
+    }
+  },
+  "models": {
+    "naive": {
+      "mae": 101.87675,
+      "wape": 0.7023924022269334
+    },
+    "rolling_mean": {
+      "mae": 87.5645,
+      "wape": 0.6037161521622972
+    },
+    "q50": {
+      "mae": 78.53146212517085,
+      "wape": 0.5414375932927993
+    }
+  },
+  "interval": {
+    "nominal": 0.8,
+    "calibration_margin_units": 0.0,
+    "raw_coverage": 0.90625,
+    "calibrated_coverage": 0.90625,
+    "mean_calibrated_width": 271.8444178433405
+  },
+  "review": {
+    "count": 1613,
+    "rate": 0.40325,
+    "rule": "Active sales days in last 28 < 4 OR calibrated width / max(q50,1) > 3."
+  },
+  "actual_total_units": 580170,
+  "algorithm": "HistGradientBoostingRegressor, pooled direct seven-day quantiles",
+  "parameters": {
+    "max_iter": 100,
+    "max_leaf_nodes": 24,
+    "min_samples_leaf": 40,
+    "learning_rate": 0.08,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "sklearn_version": "1.8.0"
+}

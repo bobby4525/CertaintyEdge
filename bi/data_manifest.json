@@ -1,0 +1,20 @@
+{
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "grain": "Month × country × 15 named product codes or Other; no transaction or customer identifiers",
+  "tables": {
+    "Month": 25,
+    "Country": 43,
+    "Product": 16,
+    "Sales": 2164,
+    "Fold": 3,
+    "Forecast": 24,
+    "Scenario": 27,
+    "Policy": 6,
+    "Decision": 486
+  },
+  "sales_amount_units": 196997849700,
+  "sales_paid_units": 11221670,
+  "sales_paid_rows": 1014945,
+  "forecast_observations": 12000,
+  "scenario_count": 27
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b4b0fa7ea91772d2e4f9",
+  "position": {
+    "x": 646,
+    "y": 94,
+    "width": 301,
+    "height": 110,
+    "z": 4000,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Forecast"
+                    }
+                  },
+                  "Property": "MAE reduction vs mean"
+                }
+              },
+              "queryRef": "Forecast.MAE reduction vs mean",
+              "nativeQueryRef": "MAE reduction vs mean",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'MAE reduction vs mean'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
