@@ -6,6 +6,10 @@
 
 CertaintyEdge links auditable retail transactions to probabilistic seven-day forecasts and explores cost-matched replenishment decisions with an uncertainty-aware, capacity-constrained switching rule.
 
+## Try it online — no installation
+
+**[Open the live CertaintyEdge Research Studio](https://bobby4525.github.io/CertaintyEdge/)**. Explore all 27 cost/capacity/fee combinations, six replenishment policies, three historical test windows and 500 products per window directly in your browser. The read-only demo uses precomputed verified backtests; it does not train models or accept new data. Recruiters can use the simulator and product explorer without Python or an account.
+
 ## Quick start (verified Python path)
 
 Python 3.12. The bundled aggregate results allow a demo without the source workbook, database service or model retraining. Internet is needed for initial dependency installation.
@@ -57,7 +61,7 @@ The internal Python namespace `retailiq` and existing environment variable/schem
        -> calibration-informed fallback rule -> inventory scenario simulation
        -> versioned FastAPI endpoints -> no-build UI / optional React studio
 
-The SQL warehouse is verified on SQLite with integer money units. The optional React studio's dependency installation and production build passed in [GitHub Actions](https://github.com/bobby4525/CertaintyEdge/actions/runs/52244320380), alongside the Python and JavaScript test jobs. The optional PostgreSQL migration and Docker build remain unverified. The web UI has not been visually tested in a live browser; the local API, assets and JavaScript helper behavior were tested.
+The SQL warehouse is verified on SQLite with integer money units. The optional React studio's dependency installation and production build passed in [GitHub Actions](https://github.com/bobby4525/CertaintyEdge/actions/runs/52244320380), alongside the Python and JavaScript test jobs. The optional PostgreSQL migration and Docker build remain unverified. The hosted research studio was opened in a live browser and its scenario and product controls were exercised; the local API, assets and JavaScript helper behavior were also tested.
 
 ## Optional React studio (production build verified in CI)
 
@@ -95,7 +99,7 @@ The wrapper refuses existing run folders. It reconstructs v1 and v2 results. Eac
 
 ## Deployment
 
-A Dockerfile and optional Compose setup are included. See docs/deployment.md. Remote CI and the React production build passed. Container deployment, PostgreSQL migration and live public application hosting remain unverified. The source repository is public; no paid hosting service has been created.
+A Dockerfile and optional Compose setup are included. See docs/deployment.md. Remote CI and the React production build passed. The [public research studio](https://bobby4525.github.io/CertaintyEdge/) is hosted for free on GitHub Pages; its static export is reproducible with `python scripts/build_public_demo.py` and deployed by the Pages workflow. Container deployment, PostgreSQL target migration and live external FastAPI hosting remain unverified. No paid hosting service has been created.
 
 ## Repository guide
 

@@ -10,10 +10,14 @@ Completed in the development workspace:
 Subsequent public repository verification:
 - [GitHub Actions release run](https://github.com/bobby4525/CertaintyEdge/actions/runs/52244320380) completed successfully: Python dependencies and tests, Node helper tests, React dependency installation and production build.
 
+Public demo verification:
+- [GitHub Pages](https://bobby4525.github.io/CertaintyEdge/) loaded in a browser: four KPI cards, six policy rows, 500 SKU choices per fold, eight forecast/decision rows. Changed shortage penalty, capacity, fee, evaluation window, SKU window and SKU; confirmed results and product dates updated without visible errors.
+- [Pages build and deployment](https://github.com/bobby4525/CertaintyEdge/actions/runs/52245928374) succeeded. The [reproducible automated deployment](https://github.com/bobby4525/CertaintyEdge/actions/runs/52246014930) and [latest project CI](https://github.com/bobby4525/CertaintyEdge/actions/runs/52246014891) also succeeded.
+- Static demo presents original precomputed historical backtests; the local Python API remains available for the full application.
+
 Not verified:
-- Chromium executable was unavailable; no browser screenshot/interaction validation.
 - React dependency installation and production build were verified by CI; browser-level visual and interaction checks remain outstanding.
 - PostgreSQL server and psycopg unavailable. Source-side fingerprint verified; no actual PostgreSQL target migration.
 - Docker not available; Dockerfile/Compose provided, not built or run.
 - Raw-to-v2 convenience rebuild wrapper not rerun end-to-end after assembly.
-- No live public deployment. No actual business costs or forecast-driven operations. No claim of established research novelty.
+- No public FastAPI server deployment.  No actual business costs or forecast-driven operations. No claim of established research novelty.
