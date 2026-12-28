@@ -3,7 +3,7 @@ export const policyNames={last_week:"Last week",rolling_mean:"Four-week mean",em
 export const fmt=n=>Number(n).toLocaleString("en-GB",{maximumFractionDigits:1});
 export const pct=n=>(100*Number(n)).toFixed(1)+"%";
 export const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-export async function api(path){const res=await fetch(path);if(!res.ok)throw Error("Request failed ("+res.status+")");return res.json();}
+export {api} from "./pages-api.mjs";
 export function params(ratio,capacity,fee){return new URLSearchParams({ratio,capacity,fee}).toString();}
 export function comparison(policies){const entries=Object.entries(policies);const min=Math.min(...entries.map(([,p])=>p.total_cost));const max=Math.max(...entries.map(([,p])=>p.total_cost));return {entries,min,max,winners:entries.filter(([,p])=>p.total_cost===min).map(([k])=>policyNames[k]),adaptiveDelta:(policies.adaptive.total_cost/policies.ml.total_cost-1)};}
 export function forecastChart(rows){
