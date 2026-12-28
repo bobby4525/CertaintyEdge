@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b6679e14609d77644394",
+  "position": {
+    "x": 265,
+    "y": 218,
+    "width": 995,
+    "height": 222,
+    "z": 7000,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fold"
+                    }
+                  },
+                  "Property": "Fold"
+                }
+              },
+              "queryRef": "Fold.Fold",
+              "nativeQueryRef": "Fold",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Forecast"
+                    }
+                  },
+                  "Property": "ML MAE"
+                }
+              },
+              "queryRef": "Forecast.ML MAE",
+              "nativeQueryRef": "ML MAE",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Forecast"
+                    }
+                  },
+                  "Property": "Historical median MAE"
+                }
+              },
+              "queryRef": "Forecast.Historical median MAE",
+              "nativeQueryRef": "Historical median MAE",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Forecast"
+                    }
+                  },
+                  "Property": "Four-week mean MAE"
+                }
+              },
+              "queryRef": "Forecast.Four-week mean MAE",
+              "nativeQueryRef": "Four-week mean MAE",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Forecast MAE by test window'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

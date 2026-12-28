@@ -10,6 +10,10 @@ CertaintyEdge links auditable retail transactions to probabilistic seven-day for
 
 **[Open the live CertaintyEdge Research Studio](https://bobby4525.github.io/CertaintyEdge/)**. Explore all 27 cost/capacity/fee combinations, six replenishment policies, three historical test windows and 500 products per window directly in your browser. The read-only demo uses precomputed verified backtests; it does not train models or accept new data. Recruiters can use the simulator and product explorer without Python or an account.
 
+## Power BI business intelligence layer
+
+**[Open the native Power BI project source](bi/README.md)** — four report pages, Power Query import, nine model tables, seven relationships and explicit DAX measures. Uses the same verified historical data, embedded as aggregate snapshots (no raw transactions or customer IDs). The project is independently checked offline; opening, refreshing and rendering it in Power BI Desktop remains to be verified. The live Research Studio above is unchanged.
+
 ## Quick start (verified Python path)
 
 Python 3.12. The bundled aggregate results allow a demo without the source workbook, database service or model retraining. Internet is needed for initial dependency installation.

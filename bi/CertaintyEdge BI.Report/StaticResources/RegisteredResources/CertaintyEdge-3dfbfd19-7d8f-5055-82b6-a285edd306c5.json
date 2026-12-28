@@ -1,0 +1,14 @@
+{
+  "name": "CertaintyEdge",
+  "dataColors": [
+    "#167B70",
+    "#244A63",
+    "#D3A24B",
+    "#859AA7",
+    "#C87355",
+    "#8786A8"
+  ],
+  "background": "#F5F8F8",
+  "foreground": "#173C45",
+  "tableAccent": "#167B70"
+}
