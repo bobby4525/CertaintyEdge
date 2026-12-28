@@ -1,0 +1,16 @@
+# Verification record — v2.0
+
+Completed in the development workspace:
+- Real source warehouse reconciliation retained. The optional PostgreSQL source fingerprint was executed on the actual SQLite database. 1,067,371 raw, 1,044,848 canonical, 22,523 copies; exact money and totals in results/postgres_source_reconciliation.json.
+- Three actual chronological model backtests completed on 12,000 product-weeks. All 27 cost/capacity/fee scenarios evaluated with six policies. Positive and negative results retained.
+- 29 Python tests passed, including API endpoints, causal input features, chronological windows, exact serialized decision recomputation, no test outcomes in gate selection, per-week caps, source fingerprint and inventory conservation across all scenarios.
+- Four Node helper tests passed; JS and React source syntax checked with Node. Both v1 and v2 no-build html and JS assets served from FastAPI.
+- Existing v1 data, metrics and model artifacts preserved.
+
+Not verified in this environment:
+- Chromium executable was unavailable; no browser screenshot/interaction validation.
+- React dependencies were not cached: offline npm install failed. React source provided but no successful dependency install, build or visual test.
+- PostgreSQL server and psycopg unavailable. Source-side fingerprint verified; no actual PostgreSQL target migration.
+- Docker not available; Dockerfile/Compose provided, not built or run; GitHub Actions workflow not yet run.
+- Raw-to-v2 convenience rebuild wrapper not rerun end-to-end after assembly.
+- No live public deployment. No actual business costs or forecast-driven operations. No claim of established research novelty.
