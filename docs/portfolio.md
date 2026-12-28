@@ -7,7 +7,7 @@ Resume bullets (use after personally reviewing and running the project):
 - Evaluated pooled quantitative demand forecasts on 12K product-weeks across three chronological backtests, reducing MAE 12.3% vs four-week mean and 2.7% vs historical median.
 - Implemented a FastAPI research dashboard comparing six replenishment policies across 27 hypothetical cost/capacity scenarios, with an explainable calibration-informed fallback and 33 passing automated tests (29 Python, 4 JavaScript).
 
-Explain the stack accurately: SQLite, Python, pandas, scikit-learn, FastAPI, HTML/CSS/JS were exercised locally. React, PostgreSQL migration and Docker are supplied but unverified. Do not list them as deployed or tested integrations until confirmed.
+Explain the stack accurately: SQLite, Python, pandas, scikit-learn, FastAPI, HTML/CSS/JS were exercised locally. React dependency installation and production build passed on GitHub Actions; runtime browser interaction has not been verified. PostgreSQL migration and Docker remain supplied but unverified. Do not describe these as deployed or runtime-tested integrations.
 
 Interview rehearsal:
 1. Why deduplicate exact matched multiset copies and not every identical line?

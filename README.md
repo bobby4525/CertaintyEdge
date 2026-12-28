@@ -1,5 +1,7 @@
 # CertaintyEdge v2.0 — Uncertainty-Aware AI for Intelligent Business Decisions
 
+[![CertaintyEdge tests](https://github.com/bobby4525/CertaintyEdge/actions/workflows/tests.yml/badge.svg)](https://github.com/bobby4525/CertaintyEdge/actions/workflows/tests.yml)
+
 **Historical research and software engineering portfolio project.** Formerly developed under the working name RetailIQ. CertaintyEdge is the release brand. This is a read-only research demonstration, not a real inventory management system.
 
 CertaintyEdge links auditable retail transactions to probabilistic seven-day forecasts and explores cost-matched replenishment decisions with an uncertainty-aware, capacity-constrained switching rule.
@@ -55,9 +57,9 @@ The internal Python namespace `retailiq` and existing environment variable/schem
        -> calibration-informed fallback rule -> inventory scenario simulation
        -> versioned FastAPI endpoints -> no-build UI / optional React studio
 
-The SQL warehouse is verified on SQLite with integer money units. An optional PostgreSQL migration and React application are supplied as source, but their runtime dependencies were not available in the development environment. They are **not verified integrations**. The live browser executable was missing, so the web UI was not visually tested. The API, assets and JavaScript helper behavior were tested.
+The SQL warehouse is verified on SQLite with integer money units. The optional React studio's dependency installation and production build passed in [GitHub Actions](https://github.com/bobby4525/CertaintyEdge/actions/runs/52244320380), alongside the Python and JavaScript test jobs. The optional PostgreSQL migration and Docker build remain unverified. The web UI has not been visually tested in a live browser; the local API, assets and JavaScript helper behavior were tested.
 
-## Optional React studio (build not yet verified)
+## Optional React studio (production build verified in CI)
 
 Requires Node 22 and npm network access. While the API runs, use:
 
@@ -93,7 +95,7 @@ The wrapper refuses existing run folders. It reconstructs v1 and v2 results. Eac
 
 ## Deployment
 
-A Dockerfile and optional Compose setup are included. See docs/deployment.md. Container, remote CI, PostgreSQL, React and public deployment remain to be verified on an environment with these services. No paid service or website has been created.
+A Dockerfile and optional Compose setup are included. See docs/deployment.md. Remote CI and the React production build passed. Container deployment, PostgreSQL migration and live public application hosting remain unverified. The source repository is public; no paid hosting service has been created.
 
 ## Repository guide
 

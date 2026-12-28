@@ -7,10 +7,13 @@ Completed in the development workspace:
 - Four Node helper tests passed; JS and React source syntax checked with Node. Both v1 and v2 no-build html and JS assets served from FastAPI.
 - Existing v1 data, metrics and model artifacts preserved.
 
-Not verified in this environment:
+Subsequent public repository verification:
+- [GitHub Actions release run](https://github.com/bobby4525/CertaintyEdge/actions/runs/52244320380) completed successfully: Python dependencies and tests, Node helper tests, React dependency installation and production build.
+
+Not verified:
 - Chromium executable was unavailable; no browser screenshot/interaction validation.
-- React dependencies were not cached: offline npm install failed. React source provided but no successful dependency install, build or visual test.
+- React dependency installation and production build were verified by CI; browser-level visual and interaction checks remain outstanding.
 - PostgreSQL server and psycopg unavailable. Source-side fingerprint verified; no actual PostgreSQL target migration.
-- Docker not available; Dockerfile/Compose provided, not built or run; GitHub Actions workflow not yet run.
+- Docker not available; Dockerfile/Compose provided, not built or run.
 - Raw-to-v2 convenience rebuild wrapper not rerun end-to-end after assembly.
 - No live public deployment. No actual business costs or forecast-driven operations. No claim of established research novelty.
