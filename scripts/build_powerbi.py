@@ -135,12 +135,12 @@ def build(out, warehouse):
     js(report/"definition.pbir",schema("item/report/definitionProperties/2.0.0",{"version":"4.0","datasetReference":{"byPath":{"path":"../"+sem.name}}}))
     js(definition/"version.json",report_schema("versionMetadata/1.0.0",{"version":"2.0.0"}))
     theme="CertaintyEdge-"+guid("theme")+".json"
-    js(report/"StaticResources"/"RegisteredResources"/theme,{"name":"CertaintyEdge","dataColors":["#167B70","#244A63","#D3A24B","#859AA7","#C87355","#8786A8"],"background":"#F5F8F8","foreground":"#173C45","tableAccent":"#167B70"})
-    js(definition/"report.json",report_schema("report/3.1.0",{"themeCollection":{"customTheme":{"name":theme,"reportVersionAtImport":{"visual":"2.5.0","report":"3.1.0","page":"2.3.0"},"type":"RegisteredResources"}},"resourcePackages":[{"name":"RegisteredResources","type":"RegisteredResources","items":[{"name":theme,"path":theme,"type":"CustomTheme"}]}],"settings":{"defaultDrillFilterOtherVisuals":True,"useEnhancedTooltips":True}}))
+    js(report/"StaticResources"/"RegisteredResources"/theme,{"name":theme,"dataColors":["#167B70","#244A63","#D3A24B","#859AA7","#C87355","#8786A8"],"background":"#F5F8F8","foreground":"#173C45","tableAccent":"#167B70"})
+    js(definition/"report.json",report_schema("report/3.1.0",{"themeCollection":{"customTheme":{"name":theme,"reportVersionAtImport":{"visual":"2.5.0","report":"3.1.0","page":"2.1.0"},"type":"RegisteredResources"}},"resourcePackages":[{"name":"RegisteredResources","type":"RegisteredResources","items":[{"name":theme,"path":theme,"type":"CustomTheme"}]}],"settings":{"defaultDrillFilterOtherVisuals":True,"useEnhancedTooltips":True}}))
     page_ids=[]
     def page(label):
         pid="ReportSection"+ident(label,24); page_ids.append(pid); p=definition/"pages"/pid
-        js(p/"page.json",report_schema("page/2.3.0",{"name":pid,"displayName":label,"displayOption":"FitToPage","height":720,"width":1280}))
+        js(p/"page.json",report_schema("page/2.1.0",{"name":pid,"displayName":label,"displayOption":"FitToPage","height":720,"width":1280}))
         return p
     def field(table,col,measure=False):
         return {"field":{"Measure" if measure else "Column":{"Expression":{"SourceRef":{"Entity":table}},"Property":col}},"queryRef":table+"."+col,"nativeQueryRef":col,"active":True}
