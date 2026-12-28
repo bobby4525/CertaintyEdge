@@ -2,7 +2,7 @@
 
 [![CertaintyEdge tests](https://github.com/bobby4525/CertaintyEdge/actions/workflows/tests.yml/badge.svg)](https://github.com/bobby4525/CertaintyEdge/actions/workflows/tests.yml)
 
-**Historical research and software engineering portfolio project.** Formerly developed under the working name RetailIQ. CertaintyEdge is the release brand. This is a read-only research demonstration, not a real inventory management system.
+**Data analytics, business intelligence and uncertainty-aware forecasting portfolio project.** Formerly developed under the working name RetailIQ. CertaintyEdge is the release brand. This is a read-only research demonstration, not a real inventory management system.
 
 CertaintyEdge links auditable retail transactions to probabilistic seven-day forecasts and explores cost-matched replenishment decisions with an uncertainty-aware, capacity-constrained switching rule.
 
@@ -12,7 +12,16 @@ CertaintyEdge links auditable retail transactions to probabilistic seven-day for
 
 ## Power BI business intelligence layer
 
-**[Open the native Power BI project source](bi/README.md)** — four report pages, Power Query import, nine model tables, seven relationships and explicit DAX measures. Uses the same verified historical data, embedded as aggregate snapshots (no raw transactions or customer IDs). The project is independently checked offline; opening, refreshing and rendering it in Power BI Desktop remains to be verified. The live Research Studio above is unchanged.
+**[Open the native Power BI project source](bi/README.md)** — four report pages, Power Query import, nine model tables, seven relationships and explicit DAX measures. Uses the same verified historical data, embedded as aggregate snapshots (no raw transactions or customer IDs). The project was checked offline, and on 2026-12-28 screenshots from a Windows Power BI Desktop session showed all four pages rendering populated visuals after refresh. Comprehensive interactive filter/DAX verification and a standalone PBIX export remain outstanding. The live Research Studio above is unchanged.
+
+## Choose how to explore
+
+| Goal | Start here |
+|---|---|
+| Explore the findings without installing software | [Live Research Studio](https://bobby4525.github.io/CertaintyEdge/) |
+| Open the native business intelligence report | [Power BI opening guide](bi/README.md) |
+| Review the data science and limitations | [Research methodology](docs/research_v2.md) |
+| Understand the technical verification | [Verification record](docs/verification_v2.md) |
 
 ## Quick start (verified Python path)
 
