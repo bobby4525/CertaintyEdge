@@ -1,6 +1,6 @@
 # CertaintyEdge | Power BI research report
 
-**Status:** native Power BI Project source (PBIP, enhanced PBIR report, TMSL semantic model) generated and checked offline. Power BI Desktop refresh/render verification is still required; no published Power BI Service report or PBIX is claimed.
+**Status:** native Power BI Project source (PBIP, enhanced PBIR report, TMSL semantic model) generated and checked offline. On 2026-12-28, screenshots from a Windows Power BI Desktop session showed data and visuals rendering on all four report pages after refresh. This is a visual smoke check, not a comprehensive slicer or DAX regression test. No published Power BI Service report or standalone PBIX is claimed.
 
 ## Open on Windows
 1. Download or clone the complete repository. Keep this folder's contents together.
@@ -25,6 +25,6 @@ The project is generated from the original SQLite warehouse and committed resear
 python scripts/build_powerbi.py --warehouse /path/to/retailiq.sqlite3
 python -m unittest discover -s tests -v
 ```
-The builder checks the warehouse fingerprint, exact paid merchandise and monthly totals, weighted forecast metrics, and all policy totals. The unit tests decode the model's embedded data, reconcile it to the original research, check dimension keys, report bindings and canvas bounds. Full Desktop and DAX execution still need a Windows environment. No change to the existing public research website: https://bobby4525.github.io/CertaintyEdge/
+The builder checks the warehouse fingerprint, exact paid merchandise and monthly totals, weighted forecast metrics, and all policy totals. The unit tests decode the model's embedded data, reconcile it to the original research, check dimension keys, report bindings and canvas bounds. A Windows Desktop visual smoke check has now confirmed that all four pages render. Exhaustive interactive filter and DAX regression checks remain outstanding. No change to the existing public research website: https://bobby4525.github.io/CertaintyEdge/
 
 Source: Daqing Chen (2012), Online Retail II, UCI Machine Learning Repository, CC BY 4.0, https://doi.org/10.24432/C5CG6D. Report format reference: https://learn.microsoft.com/en-us/power-bi/developer/embedded/projects-enhanced-report-format.
